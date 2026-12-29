@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://svay-montag.github.io/sitemap.xml

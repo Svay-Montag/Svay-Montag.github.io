@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свай-Монтаж96 — монтаж винтовых свай и обвязка в Екатеринбурге и Свердловской области</title>
+<meta name="description" content="Монтаж винтовых свай 57, 60, 73 и 89 мм под дом, баню, гараж, забор и террасу в Екатеринбурге, Первоуральске и Свердловской области. Расчёт количества свай, обвязка из бруса 150×150 и доски 50×150×6000, онлайн-калькулятор стоимости.">
+<link rel="canonical" href="https://svay-montag.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Свай-Монтаж96 — монтаж винтовых свай в Екатеринбурге и Свердловской области">
+<meta property="og:description" content="Фундамент на винтовых сваях и монтаж винтовых свай под ключ в Екатеринбурге и Свердловской области. Сваи под дом, баню, забор и террасу. Онлайн-калькулятор стоимости.">
+<meta property="og:url" content="https://svay-montag.github.io/">
+<meta property="og:locale" content="ru_RU">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>СВАЙ-МОНТАЖ96</a>
+    <nav aria-label="Основное меню">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="uslugi.html">Услуги и цены</a>
+      <a href="index.html#calc">Калькулятор</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Монтаж винтовых свай в Екатеринбурге и Свердловской области</h1>
+      <p class="lead">Ставим свайные фундаменты под дома, бани, гаражи, заборы и террасы в Екатеринбурге, Первоуральске и Свердловской области. Считаем стоимость по размерам участка за минуту — до звонка.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#calc">Рассчитать стоимость</a>
+        <a class="btn" href="uslugi.html">Услуги и цены</a>
+      </div>
+      <ul class="facts">
+        <li>Выезд бригады и замер</li>
+        <li>Сваи 57, 60, 73 и 89 мм</li>
+        <li>Обвязка: брус 150×150 + доска 50×150×6000</li>
+        <li>Работаем от Первоуральска до Екатеринбурга</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Что делаем</h2>
+        <p>Фундамент на винтовых сваях не требует земляных работ и заезда ровно в любое время года. Подбираем диаметр сваи по нагрузке и грунту, считаем количество и раскладку, собираем обвязку.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Фундамент под дом</h3>
+          <p>Сетка свай по шагу 1,5–2,5 м под каркасные, брусовые и газобетонные дома. Расчёт несущей способности по типу сваи.</p>
+        </article>
+        <article class="card">
+          <h3>Баня и гараж</h3>
+          <p>Усиленные сваи под баню, гараж или хозблок. Шаг свай и обвязка — под конкретный проект.</p>
+        </article>
+        <article class="card">
+          <h3>Забор и терраса</h3>
+          <p>Сваи под забор с шагом 2–2,5 м, под террасу и навес. Быстрый монтаж за 1 день.</p>
+        </article>
+        <article class="card">
+          <h3>Обвязка</h3>
+          <p>Брус 150×150 по периметру и доска 50×150×6000 мм (пакет). Рассчитываем материалы по размерам вашего пятна застройки.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="calc">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Калькулятор свайного фундамента</h2>
+        <p>Укажите размеры пятна застройки, шаг свай и диаметр — посчитаем количество свай, периметр и ориентировочную стоимость монтажа.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="calc-form" id="calcForm" novalidate>
+          <label>Длина (м)
+            <input type="number" id="len" name="len" min="0.5" max="60" step="0.1" value="8">
+          </label>
+          <label>Ширина (м)
+            <input type="number" id="wid" name="wid" min="0.5" max="60" step="0.1" value="6">
+          </label>
+          <label>Шаг свай (м)
+            <select id="step" name="step">
+              <option value="1.5">1,5 м</option>
+              <option value="2" selected>2,0 м</option>
+              <option value="2.5">2,5 м</option>
+            </select>
+          </label>
+          <label>Тип сваи
+            <select id="pile" name="pile">
+              <option value="s57">Свая 57 мм</option>
+              <option value="s60">Свая 60 мм</option>
+              <option value="s73" selected>Свая 73 мм</option>
+              <option value="s89">Свая 89 мм</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="obw" name="obw" checked>
+            Обвязка (брус 150×150 + доска 50×150×6000)
+          </label>
+          <p class="calc-note">Расчёт ориентировочный: для точного количества нужен замер и проверка грунта.</p>
+        </form>
+
+        <div class="calc-out" aria-live="polite">
+          <p id="calcErr" class="calc-err" hidden></p>
+          <svg id="plan" viewBox="0 0 300 200" role="img" aria-label="Схема расстановки свай">
+            <g id="planGrid"></g>
+          </svg>
+          <p class="grid-cap" id="gridCap">Схема расстановки свай</p>
+          <dl class="calc-res">
+            <div><dt>Свай, шт</dt><dd id="rPiles">—</dd></div>
+            <div><dt>Периметр обвязки, м</dt><dd id="rPerim">—</dd></div>
+            <div><dt>Монтаж свай, ₽</dt><dd id="rPileCost">—</dd></div>
+            <div><dt>Брус 150×150, 6 м</dt><dd id="rBrus">—</dd></div>
+          </dl>
+          <p class="calc-mat" id="matOut">Доска 50×150×6000 — пакет (уточняется после замера).</p>
+          <p class="calc-total">Итого за монтаж свай: <strong id="rTotal">—</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Как проходит монтаж</h2>
+        <p>От заявки до подписанного акта — четыре шага. Все этапы фиксируем в графике, чтобы бригада приехала в согласованный день.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Заявка и замер</h3>
+          <p>Уточняем размеры, тип постройки и грунт на участке. Выезд бригады и замер — бесплатно.</p>
+        </li>
+        <li>
+          <h3>Расчёт и график</h3>
+          <p>Считаем количество свай и обвязки, фиксируем цену и дату монтажа в графике монтажей.</p>
+        </li>
+        <li>
+          <h3>Монтаж свай</h3>
+          <p>Завинчиваем сваи по разметке, выводим по уровню, закрепляем обвязку. Обычно 1–2 дня.</p>
+        </li>
+        <li>
+          <h3>Обвязка и сдача</h3>
+          <p>Собираем обвязку из бруса 150×150 и доски 50×150×6000, сдаём объект по акту.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="geo">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Где работаем</h2>
+        <p>Бригады выезжают по Екатеринбургу и области. Ниже — районы, где чаще всего ставим сваи. Если вашего населённого пункта нет в списке — уточните в заявке.</p>
+      </div>
+      <ul class="chips">
+        <li>Екатеринбург</li>
+        <li>Первоуральск</li>
+        <li>Ревда</li>
+        <li>Новоуральск</li>
+        <li>Верхняя Пышма</li>
+        <li>Берёзовский</li>
+        <li>Сысерть</li>
+        <li>Арамиль</li>
+        <li>Полевской</li>
+        <li>Нижний Тагил</li>
+        <li>Каменск-Уральский</li>
+        <li>Белоярский</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Сколько стоит монтаж свай?</summary>
+          <p>Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Полную сумму по вашему объекту покажет калькулятор выше, точную цену уточним после замера.</p>
+        </details>
+        <details>
+          <summary>Можно ли ставить сваи зимой?</summary>
+          <p>Да. Винтовые сваи не требуют земляных работ, поэтому монтаж возможен в любое время года, пока участок доступен для бригады.</p>
+        </details>
+        <details>
+          <summary>Какой грунт подходит?</summary>
+          <p>Винтовые сваи работают на суглинках, глинах, супесях и песках. На торфе и насыпных грунтах нужен расчёт несущей способности — уточним на замере.</p>
+        </details>
+        <details>
+          <summary>Сколько свай нужно на дом 8×6?</summary>
+          <p>При шаге 2 м — примерно 20 свай по сетке 5×4, точное количество зависит от проекта и нагрузки. Калькулятор покажет схему для ваших размеров.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" id="contacts">
+    <div class="wrap">
+      <h2>Нужен расчёт по вашему участку?</h2>
+      <p>Позвоните или напишите — посчитаем винтовые сваи под дом, баню или забор и назовём дату монтажа.</p>
+      <p><a class="btn" href="tel:+79326104000">+7 (932) 610-40-00</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Сколько стоит монтаж свай?</summary>
+          <p>Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Полную сумму по вашему объекту покажет калькулятор выше, точную цену уточним после замера.</p>
+        </details>
+        <details>
+          <summary>Можно ли ставить сваи зимой?</summary>
+          <p>Да. Винтовые сваи не требуют земляных работ, поэтому монтаж возможен в любое время года, пока участок доступен для бригады.</p>
+        </details>
+        <details>
+          <summary>Какой грунт подходит?</summary>
+          <p>Винтовые сваи работают на суглинках, глинах, супесях и песках. На торфе и насыпных грунтах нужен расчёт несущей способности — уточним на замере.</p>
+        </details>
+        <details>
+          <summary>Сколько свай нужно на дом 8×6?</summary>
+          <p>При шаге 2 м — примерно 20 свай по сетке 5×4, точное количество зависит от проекта и нагрузки. Калькулятор покажет схему для ваших размеров.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" id="contacts">
+    <div class="wrap">
+      <h2>Нужен расчёт по вашему участку?</h2>
+      <p>Позвоните или напишите — посчитаем винтовые сваи под дом, баню или забор и назовём дату монтажа.</p>
+      <p><a class="btn" href="tel:+79326104000">+7 (932) 610-40-00</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Свай-Монтаж96. Екатеринбург, Свердловская область</span>
+    <span><a href="uslugi.html">Услуги и цены</a> · <a href="#calc">Калькулятор</a></span>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Свай-Монтаж96",
+  "description": "Монтаж винтовых свай и обвязки в Екатеринбурге и Свердловской области",
+  "areaServed": ["Екатеринбург", "Первоуральск", "Свердловская область"],
+  "url": "https://svay-montag.github.io/",
+  "telephone": "+7-932-610-40-00",
+  "priceRange": "от 1 600 ₽"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько стоит монтаж свай?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Полную сумму по вашему объекту покажет калькулятор, точную цену уточним после замера."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли ставить сваи зимой?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Винтовые сваи не требуют земляных работ, поэтому монтаж возможен в любое время года, пока участок доступен для бригады."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Какой грунт подходит?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Винтовые сваи работают на суглинках, глинах, супесях и песках. На торфе и насыпных грунтах нужен расчёт несущей способности — уточним на замере."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько свай нужно на дом 8×6?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "При шаге 2 м — примерно 20 свай по сетке 5×4, точное количество зависит от проекта и нагрузки. Калькулятор покажет схему для ваших размеров."
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var pileTypes = {
+    s57: { price: 1600, label: "57 мм" },
+    s60: { price: 1600, label: "60 мм" },
+    s73: { price: 2100, label: "73 мм" },
+    s89: { price: 2100, label: "89 мм" }
+  };
+  var BRUS_LEN = 6;   // длина бруса 150×150, м
+
+  var lenEl = document.getElementById("len");
+  var widEl = document.getElementById("wid");
+  var stepEl = document.getElementById("step");
+  var pileEl = document.getElementById("pile");
+  var obwEl = document.getElementById("obw");
+  var errEl = document.getElementById("calcErr");
+  var grid = document.getElementById("planGrid");
+  var out = {
+    piles: document.getElementById("rPiles"),
+    perim: document.getElementById("rPerim"),
+    pileCost: document.getElementById("rPileCost"),
+    brus: document.getElementById("rBrus"),
+    matOut: document.getElementById("matOut"),
+    total: document.getElementById("rTotal")
+  };
+  var cap = document.getElementById("gridCap");
+
+  function fmt(n) {
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+  }
+
+  function drawPlan(L, W, sx, sy, nx, ny) {
+    grid.innerHTML = "";
+    var pad = 18, minX = pad, minY = pad;
+    var maxW = 300 - pad * 2, maxH = 200 - pad * 2;
+    var scale = Math.min(maxW / L, maxH / W);
+    var x0 = minX + (maxW - L * scale) / 2;
+    var y0 = minY + (maxH - W * scale) / 2;
+
+    var rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    rect.setAttribute("x", x0);
+    rect.setAttribute("y", y0);
+    rect.setAttribute("width", L * scale);
+    rect.setAttribute("height", W * scale);
+    rect.setAttribute("fill", "none");
+    rect.setAttribute("stroke", "rgba(255,255,255,0.28)");
+    rect.setAttribute("stroke-dasharray", "4 4");
+    grid.appendChild(rect);
+
+    for (var i = 0; i < nx; i++) {
+      for (var j = 0; j < ny; j++) {
+        var c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        c.setAttribute("cx", x0 + i * sx * scale);
+        c.setAttribute("cy", y0 + j * sy * scale);
+        c.setAttribute("r", 4.2);
+        c.setAttribute("fill", "#e06a21");
+        grid.appendChild(c);
+      }
+    }
+  }
+
+  function calc() {
+    var L = parseFloat(lenEl.value), W = parseFloat(widEl.value), st = parseFloat(stepEl.value);
+    errEl.hidden = true;
+    if (!isFinite(L) || !isFinite(W) || L <= 0 || W <= 0) {
+      errEl.textContent = "Укажите длину и ширину больше нуля.";
+      errEl.hidden = false;
+      out.piles.textContent = "—"; out.perim.textContent = "—";
+      out.pileCost.textContent = "—"; out.brus.textContent = "—";
+      out.matOut.textContent = "Доска 50×150×6000 — пакет (уточняется после замера).";
+      out.total.textContent = "—";
+      grid.innerHTML = "";
+      return;
+    }
+    if (L > 60 || W > 60) {
+      errEl.textContent = "Слишком большой размер — проверьте длину и ширину (замер уточнит).";
+      errEl.hidden = false;
+      return;
+    }
+    var nx = Math.max(2, Math.round(L / st) + 1);
+    var ny = Math.max(2, Math.round(W / st) + 1);
+    var pileCount = nx * ny;
+    var perim = 2 * (L + W);
+    var type = pileTypes[pileEl.value] || pileTypes.s73;
+    var pileCost = pileCount * type.price;
+    var brus = Math.ceil(perim / BRUS_LEN);
+
+    out.piles.textContent = pileCount + " шт";
+    out.perim.textContent = perim.toFixed(1).replace(".", ",") + " м";
+    out.pileCost.textContent = fmt(pileCost) + " ₽";
+    if (obwEl.checked) {
+      out.brus.textContent = brus + " шт";
+      out.matOut.textContent = "Обвязка: брус 150×150 — " + brus + " шт по 6 м; доска 50×150×6000 — пакет. Стоимость обвязки — после замера.";
+    } else {
+      out.brus.textContent = "—";
+      out.matOut.textContent = "Обвязка не учитывается в расчёте.";
+    }
+    out.total.textContent = fmt(pileCost) + " ₽";
+    cap.textContent = "Сетка " + nx + " × " + ny + " = " + pileCount + " свай " + type.label + ", шаг " + st.toFixed(1).replace(".", ",") + " м";
+    drawPlan(L, W, st, st, nx, ny);
+  }
+
+  [lenEl, widEl, stepEl, pileEl, obwEl].forEach(function (el) {
+    el.addEventListener("input", calc);
+    el.addEventListener("change", calc);
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>
