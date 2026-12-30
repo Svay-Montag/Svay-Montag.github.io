@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Свай-Монтаж96 — монтаж винтовых свай и обвязка в Екатеринбурге и Свердловской области</title>
-<meta name="description" content="Монтаж винтовых свай 57, 60, 73 и 89 мм под дом, баню, гараж, забор и террасу в Екатеринбурге, Первоуральске и Свердловской области. Расчёт количества свай, обвязка из бруса 150×150 и доски 50×150×6000, онлайн-калькулятор стоимости.">
+<meta name="description" content="Монтаж винтовых свай 57, 60, 73 и 89 мм под дом, баню, гараж, забор и террасу в Екатеринбурге, Первоуральске и Свердловской области. Расчёт количества свай, обвязка брусом 150×150 или доской 50×150×6000, онлайн-калькулятор стоимости.">
 <link rel="canonical" href="https://svay-montag.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Свай-Монтаж96 — монтаж винтовых свай в Екатеринбурге и Свердловской области">
@@ -44,7 +44,7 @@
       <ul class="facts">
         <li>Выезд бригады и замер</li>
         <li>Сваи 57, 60, 73 и 89 мм</li>
-        <li>Обвязка: брус 150×150 + доска 50×150×6000</li>
+        <li>Обвязка: брус 150×150 или доска 50×150×6000</li>
         <li>Работаем от Первоуральска до Екатеринбурга</li>
       </ul>
     </div>
@@ -71,7 +71,7 @@
         </article>
         <article class="card">
           <h3>Обвязка</h3>
-          <p>Брус 150×150 по периметру и доска 50×150×6000 мм (пакет). Рассчитываем материалы по размерам вашего пятна застройки.</p>
+          <p>Обвязка брусом 150×150 или доской 50×150×6000 мм (пакет). Цена — 650 ₽/м.п.</p>
         </article>
       </div>
     </div>
@@ -81,7 +81,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Калькулятор свайного фундамента</h2>
-        <p>Укажите размеры пятна застройки, шаг свай и диаметр — посчитаем количество свай, периметр и ориентировочную стоимость монтажа.</p>
+        <p>Укажите размеры пятна застройки, шаг свай и диаметр — посчитаем количество свай, длину обвязки и ориентировочную стоимость монтажа с обвязкой.</p>
       </div>
 
       <div class="calc-grid">
@@ -107,9 +107,12 @@
               <option value="s89">Свая 89 мм</option>
             </select>
           </label>
-          <label class="check">
-            <input type="checkbox" id="obw" name="obw" checked>
-            Обвязка (брус 150×150 + доска 50×150×6000)
+          <label>Обвязка
+            <select id="obw" name="obw">
+              <option value="brus" selected>Брус 150×150</option>
+              <option value="board">Доска 50×150×6000 мм</option>
+              <option value="none">Без обвязки</option>
+            </select>
           </label>
           <p class="calc-note">Расчёт ориентировочный: для точного количества нужен замер и проверка грунта.</p>
         </form>
@@ -122,12 +125,13 @@
           <p class="grid-cap" id="gridCap">Схема расстановки свай</p>
           <dl class="calc-res">
             <div><dt>Свай, шт</dt><dd id="rPiles">—</dd></div>
-            <div><dt>Периметр обвязки, м</dt><dd id="rPerim">—</dd></div>
+            <div><dt>Длина обвязки, м</dt><dd id="rPerim">—</dd></div>
             <div><dt>Монтаж свай, ₽</dt><dd id="rPileCost">—</dd></div>
-            <div><dt>Брус 150×150, 6 м</dt><dd id="rBrus">—</dd></div>
+            <div><dt>Обвязка, ₽</dt><dd id="rObwCost">—</dd></div>
+            <div><dt id="rObwLabel">Брус 150×150, 6 м</dt><dd id="rBrus">—</dd></div>
           </dl>
-          <p class="calc-mat" id="matOut">Доска 50×150×6000 — пакет (уточняется после замера).</p>
-          <p class="calc-total">Итого за монтаж свай: <strong id="rTotal">—</strong></p>
+          <p class="calc-mat" id="matOut">Цена обвязки — 650 ₽/м.п.</p>
+          <p class="calc-total">Итого за монтаж свай и обвязку: <strong id="rTotal">—</strong></p>
         </div>
       </div>
     </div>
@@ -154,7 +158,7 @@
         </li>
         <li>
           <h3>Обвязка и сдача</h3>
-          <p>Собираем обвязку из бруса 150×150 и доски 50×150×6000, сдаём объект по акту.</p>
+          <p>Собираем обвязку брусом 150×150 или доской 50×150×6000, сдаём объект по акту.</p>
         </li>
       </ol>
     </div>
@@ -206,7 +210,7 @@
       <div class="faq">
         <details>
           <summary>Сколько стоит монтаж свай?</summary>
-          <p>Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Полную сумму по вашему объекту покажет калькулятор выше, точную цену уточним после замера.</p>
+          <p>Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Обвязка брусом или доской — 650 ₽/м.п. Полную сумму по вашему объекту покажет калькулятор выше, точную цену уточним после замера.</p>
         </details>
         <details>
           <summary>Можно ли ставить сваи зимой?</summary>
@@ -263,7 +267,7 @@
       "name": "Сколько стоит монтаж свай?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Полную сумму по вашему объекту покажет калькулятор, точную цену уточним после замера."
+        "text": "Монтаж сваи 57 или 60 мм — 1 600 ₽ за штуку, сваи 73 или 89 мм — 2 100 ₽ за штуку. Обвязка брусом или доской — 650 ₽/м.п. Полную сумму по вашему объекту покажет калькулятор, точную цену уточним после замера."
       }
     },
     {
@@ -304,6 +308,7 @@
     s89: { price: 2100, label: "89 мм" }
   };
   var BRUS_LEN = 6;   // длина бруса 150×150, м
+  var OBW_PRICE = 650; // цена обвязки, ₽/м.п.
 
   var lenEl = document.getElementById("len");
   var widEl = document.getElementById("wid");
@@ -316,7 +321,9 @@
     piles: document.getElementById("rPiles"),
     perim: document.getElementById("rPerim"),
     pileCost: document.getElementById("rPileCost"),
+    obwCost: document.getElementById("rObwCost"),
     brus: document.getElementById("rBrus"),
+    obwLabel: document.getElementById("rObwLabel"),
     matOut: document.getElementById("matOut"),
     total: document.getElementById("rTotal")
   };
@@ -344,6 +351,17 @@
     rect.setAttribute("stroke-dasharray", "4 4");
     grid.appendChild(rect);
 
+    for (var vi = 0; vi < nx; vi++) {
+      var line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.setAttribute("x1", x0 + vi * sx * scale);
+      line.setAttribute("x2", x0 + vi * sx * scale);
+      line.setAttribute("y1", y0);
+      line.setAttribute("y2", y0 + (ny - 1) * sy * scale);
+      line.setAttribute("stroke", "rgba(255,255,255,0.24)");
+      line.setAttribute("stroke-width", "1");
+      grid.appendChild(line);
+    }
+
     for (var i = 0; i < nx; i++) {
       for (var j = 0; j < ny; j++) {
         var c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
@@ -363,8 +381,9 @@
       errEl.textContent = "Укажите длину и ширину больше нуля.";
       errEl.hidden = false;
       out.piles.textContent = "—"; out.perim.textContent = "—";
-      out.pileCost.textContent = "—"; out.brus.textContent = "—";
-      out.matOut.textContent = "Доска 50×150×6000 — пакет (уточняется после замера).";
+      out.pileCost.textContent = "—"; out.obwCost.textContent = "—"; out.brus.textContent = "—";
+      out.obwLabel.textContent = "Обвязка";
+      out.matOut.textContent = "Укажите размеры, чтобы рассчитать обвязку.";
       out.total.textContent = "—";
       grid.innerHTML = "";
       return;
@@ -377,22 +396,33 @@
     var nx = Math.max(2, Math.round(L / st) + 1);
     var ny = Math.max(2, Math.round(W / st) + 1);
     var pileCount = nx * ny;
-    var perim = 2 * (L + W);
+    // Длина обвязки: верхняя и нижняя стороны плюс все вертикальные линии свай,
+    // включая внутренние.
+    var obwLen = 2 * L + nx * W;
     var type = pileTypes[pileEl.value] || pileTypes.s73;
     var pileCost = pileCount * type.price;
-    var brus = Math.ceil(perim / BRUS_LEN);
+    var brus = Math.ceil(obwLen / BRUS_LEN);
+    var obwLenText = obwLen.toFixed(1).replace(".", ",");
+    var obwCost = obwEl.value === "none" ? 0 : obwLen * OBW_PRICE;
 
     out.piles.textContent = pileCount + " шт";
-    out.perim.textContent = perim.toFixed(1).replace(".", ",") + " м";
+    out.perim.textContent = obwLenText + " м";
     out.pileCost.textContent = fmt(pileCost) + " ₽";
-    if (obwEl.checked) {
+    out.obwCost.textContent = fmt(obwCost) + " ₽";
+    if (obwEl.value === "brus") {
+      out.obwLabel.textContent = "Брус 150×150, 6 м";
       out.brus.textContent = brus + " шт";
-      out.matOut.textContent = "Обвязка: брус 150×150 — " + brus + " шт по 6 м; доска 50×150×6000 — пакет. Стоимость обвязки — после замера.";
+      out.matOut.textContent = "Обвязка брусом: " + obwLenText + " м.п. × 650 ₽ = " + fmt(obwCost) + " ₽. Брус 150×150 — " + brus + " шт по 6 м.";
+    } else if (obwEl.value === "board") {
+      out.obwLabel.textContent = "Доска 50×150×6000 мм";
+      out.brus.textContent = "пакет";
+      out.matOut.textContent = "Обвязка доской 50×150×6000: " + obwLenText + " м.п. × 650 ₽ = " + fmt(obwCost) + " ₽. Доска — пакет.";
     } else {
+      out.obwLabel.textContent = "Обвязка";
       out.brus.textContent = "—";
       out.matOut.textContent = "Обвязка не учитывается в расчёте.";
     }
-    out.total.textContent = fmt(pileCost) + " ₽";
+    out.total.textContent = fmt(pileCost + obwCost) + " ₽";
     cap.textContent = "Сетка " + nx + " × " + ny + " = " + pileCount + " свай " + type.label + ", шаг " + st.toFixed(1).replace(".", ",") + " м";
     drawPlan(L, W, st, st, nx, ny);
   }
