@@ -59,19 +59,27 @@ p { margin: 0 0 1em; }
   .head-in { grid-template-columns: 1fr; grid-template-areas: "brand" "contact" "nav"; gap: 8px; padding-top: 10px; padding-bottom: 10px; }
   .head-contact { justify-self: stretch; justify-content: space-between; gap: 10px; }
   .head-phone { font-size: 0.95rem; }
-  .site-head nav { flex-wrap: nowrap; overflow-x: auto; gap: 4px 16px; padding-bottom: 3px; scrollbar-width: thin; }
+  .site-head nav { flex-wrap: wrap; gap: 4px 14px; }
   .site-head nav a { white-space: nowrap; }
 }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; padding: 72px 0 56px; overflow: hidden; background:
-  linear-gradient(180deg, rgba(243,241,236,0) 60%, var(--paper) 100%),
-  repeating-linear-gradient(0deg, rgba(19,34,43,0.05) 0 1px, transparent 1px 40px),
-  repeating-linear-gradient(90deg, rgba(19,34,43,0.05) 0 1px, transparent 1px 40px);
+.hero { position: relative; padding: 84px 0 72px; overflow: hidden; color: #fff; background:
+  linear-gradient(90deg, rgba(10,22,30,0.93) 0%, rgba(10,22,30,0.78) 42%, rgba(10,22,30,0.28) 100%),
+  url("photos/hero-svay.webp") center / cover no-repeat;
 }
-.hero h1 { max-width: 20ch; }
-.hero .lead { margin-bottom: 28px; }
+.hero h1 { max-width: 20ch; text-shadow: 0 2px 18px rgba(0,0,0,0.3); }
+.hero .lead { margin-bottom: 28px; color: #e3ebf1; }
+.hero .btn:not(.btn-primary) { border-color: rgba(255,255,255,0.82); color: #fff; }
+.hero .btn:not(.btn-primary):hover { background: #fff; color: var(--ink); }
+.hero .facts { color: #dbe4ea; }
 .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 34px; }
+@media (max-width: 760px) {
+  .hero { padding: 64px 0 56px; background:
+    linear-gradient(180deg, rgba(10,22,30,0.9) 0%, rgba(10,22,30,0.72) 100%),
+    url("photos/hero-svay.webp") center / cover no-repeat;
+  }
+}
 
 .btn { display: inline-block; padding: 13px 22px; font-weight: 700; text-decoration: none; border-radius: var(--radius); border: 2px solid var(--ink); color: var(--ink); background: transparent; cursor: pointer; font-size: 1rem; }
 .btn:hover { background: var(--ink); color: #fff; }
