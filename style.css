@@ -40,12 +40,28 @@ p { margin: 0 0 1em; }
 
 /* ---------- Header ---------- */
 .site-head { background: var(--ink); color: #fff; }
-.head-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 62px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; letter-spacing: 0.08em; font-size: 0.95rem; }
+.head-in { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "brand nav contact"; align-items: center; gap: 10px 22px; min-height: 62px; padding-top: 8px; padding-bottom: 8px; }
+.brand { grid-area: brand; display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; letter-spacing: 0.08em; font-size: 0.95rem; white-space: nowrap; }
 .brand-mark { width: 18px; height: 18px; border: 3px solid var(--accent); border-radius: 50%; display: inline-block; }
-.site-head nav { display: flex; gap: 4px 18px; flex-wrap: wrap; }
+.site-head nav { grid-area: nav; display: flex; gap: 4px 16px; flex-wrap: wrap; justify-content: center; }
 .site-head nav a { color: #dbe4ea; text-decoration: none; font-size: 0.95rem; padding: 6px 2px; border-bottom: 2px solid transparent; }
 .site-head nav a:hover, .site-head nav a:focus-visible { color: #fff; border-bottom-color: var(--accent); }
+.head-contact { grid-area: contact; display: flex; align-items: center; gap: 12px; justify-self: end; }
+.head-phone { color: #fff; text-decoration: none; font-weight: 700; font-size: 0.93rem; white-space: nowrap; }
+.head-phone:hover, .head-phone:focus-visible { color: #ffb37d; }
+.site-head .head-call { padding: 9px 15px; font-size: 0.9rem; white-space: nowrap; }
+.head-phone:focus-visible, .head-call:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 1040px) {
+  .head-in { grid-template-columns: 1fr auto; grid-template-areas: "brand contact" "nav nav"; }
+  .site-head nav { justify-content: flex-start; }
+}
+@media (max-width: 560px) {
+  .head-in { grid-template-columns: 1fr; grid-template-areas: "brand" "contact" "nav"; gap: 8px; padding-top: 10px; padding-bottom: 10px; }
+  .head-contact { justify-self: stretch; justify-content: space-between; gap: 10px; }
+  .head-phone { font-size: 0.95rem; }
+  .site-head nav { flex-wrap: nowrap; overflow-x: auto; gap: 4px 16px; padding-bottom: 3px; scrollbar-width: thin; }
+  .site-head nav a { white-space: nowrap; }
+}
 
 /* ---------- Hero ---------- */
 .hero { position: relative; padding: 72px 0 56px; overflow: hidden; background:
